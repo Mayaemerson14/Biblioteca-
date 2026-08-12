@@ -1,7 +1,9 @@
 import 'dart:io';
-import 'agregar_libro.dart'; // Importa la función de agregar libro
+import 'agregar_libro.dart';
+import 'listar_libros.dart'; // Import de Axebiel
+import 'actualizar_libro.dart'; // Import de Axebiel
+import 'eliminar_libro.dart'; // Import de Jordy
 
-// Lista principal donde se almacenan los libros
 List<Map<String, dynamic>> libros = [];
 
 void main() {
@@ -22,17 +24,16 @@ void main() {
 
     switch (opcion) {
       case '1':
-        // Llama a la función que está en agregar_libro.dart
         agregarLibro(libros);
         break;
       case '2':
-        print('\n⚠️ Opción a cargo de Axebiel.');
+        listarLibros(libros);
         break;
       case '3':
-        print('\n⚠️ Opción a cargo de Axebiel.');
+        actualizarLibro(libros);
         break;
       case '4':
-        print('\n⚠️ Opción a cargo de Jordy.');
+        eliminarLibro(libros);
         break;
       case '5':
         print('\nSaliendo del programa...');
